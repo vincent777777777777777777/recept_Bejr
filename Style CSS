@@ -1,0 +1,109 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body and font */
+body {
+  background-color: #f3e6d8; /* světle béžové pozadí */
+  font-family: 'Outfit', sans-serif;
+  display: flex;
+  justify-content: center;
+  padding: 40px 20px;
+  color: #333333;
+}
+
+/* Hlavní karta */
+.card {
+  background: white;
+  max-width: 700px;
+  width: 100%;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+}
+
+/* Obrázek */
+.card img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  display: block;
+}
+
+/* Nadpis */
+.card h1 {
+  font-family: 'Young Serif', serif;
+  font-weight: 700;
+  font-size: 2rem;
+  margin-bottom: 10px;
+  color: #3b2f2f; /* tmavě hnědá barva */
+}
+
+/* Popis */
+.description {
+  font-weight: 400;
+  font-size: 1rem;
+  color: #555555;
+  margin-bottom: 20px;
+  line-height: 1.5;
+}
+
+/* Příprava box */
+.prep-box {
+  background-color: #fff5fa; /* světle růžové pozadí */
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+/* Nadpisy sekcí */
+.card h2, .prep-box h3 {
+  font-family: 'Young Serif', serif;
+  color: #854632; /* tmavě oranžová */
+  margin: 0 0 15px 0;
+  font-weight: 600;
+}
+
+/* Seznamy */
+ul, ol {
+  margin-left: 20px;
+  margin-bottom: 20px;
+  color: #3b2f2f;
+}
+
+li {
+  margin-bottom: 8px;
+  font-weight: 400;
+}
+
+/* Horizontální čára */
+hr {
+  border: none;
+  border-top: 1px solid #eee;
+  margin: 20px 0;
+}
+
+/* Tabulka nutričních hodnot */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+td {
+  padding: 10px 0;
+  border-bottom: 1px solid #eee;
+  color: #3b2f2f;
+  font-weight: 400;
+}
+
+/* Hodnoty v tabulce */
+.value {
+  color: #854632;
+  font-weight: 700;
+  text-align: right;
+  width: 100px;
+}
